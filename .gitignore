@@ -1,0 +1,14 @@
+# Virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Large model artifacts & training checkpoints
+artifacts/checkpoints/
+artifacts/distilbert-ticket-classifier/
+artifacts/baseline/*.joblib
+
+# OS & editor files
+.DS_Store
+Thumbs.db
